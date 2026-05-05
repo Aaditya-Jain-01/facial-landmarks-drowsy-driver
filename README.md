@@ -23,7 +23,6 @@ This repository is based on the research paper presented at **IEEE ICERCS'23**:
 
 
 ## 📸 Demo
-*(Add screenshots here for maximum recruiter impact)*  
 Example placeholders:
 ![Active Driver Example](active.png)
 ![Drowsy Driver Example](drowsy.png)
