@@ -10,10 +10,6 @@
 ## 🧠 Overview
 This project implements a **real-time driver drowsiness detection system** using **OpenCV** and **DLib**. By analyzing facial landmarks, the model calculates the **Eye Aspect Ratio (EAR)**, **Mouth Aspect Ratio (MAR)**, and **head tilt** to detect signs of fatigue. When drowsiness is detected, the system triggers an alarm and can send alerts to registered contacts for enhanced safety.
 
-This repository is based on the research paper presented at **IEEE ICERCS'23**:  
-*Facial Landmarks Based Drowsy Driver Detection Model with OpenCV and DLib.*
-
-
 ## ⚙️ Features
 - **Facial landmark detection** using 68 coordinates from DLib.  
 - **Eye closure detection** with EAR thresholding (0.2).  
