@@ -73,11 +73,10 @@ The system will:
 The system successfully alerts drivers and sends notifications to family members when drowsiness is detected.
 
 
-## 📚 References
-This project is based on the paper:  
-**Facial Landmarks Based Drowsy Driver Detection Model with OpenCV and DLib**  
-Presented at *IEEE International Conference on Emerging Research in Computational Science (ICERCS'23)*.  
-DOI: 10.1109/ICERCS57948.2023.10434003  
+## 📌 Note on Publication
+This project was originally developed as an implementation of driver drowsiness detection using facial landmarks, OpenCV, and DLib.  
+Following successful results, it was later submitted and accepted for presentation at the **IEEE International Conference on Emerging Research in Computational Science (ICERCS’23)** and was then published on the IEEE Xplore site.
+
 
 
 ## 🪪 License
